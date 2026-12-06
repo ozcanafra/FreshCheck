@@ -6,6 +6,7 @@ colorTo: yellow
 sdk: docker
 app_port: 7860
 pinned: false
+short_description: Meyve tazelik sınıflandırma
 ---
 
 # FreshCheck — Meyven taze mi?
