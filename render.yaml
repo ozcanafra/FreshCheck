@@ -6,3 +6,4 @@ services:
     plan: free
     region: frankfurt
     healthCheckPath: /health
+    branch: web

@@ -249,7 +249,7 @@ Notlar:
   aynı Dockerfile HF Spaces'te de çalışır.
 - Ücretsiz plan 15 dakika trafik gelmezse uyur; ilk istek yaklaşık 1 dakika sürer.
   **Demodan 2–3 dakika önce siteyi bir kez açın.**
-- `main` dalına her push otomatik yeniden deploy eder.
+- `web` dalına her push otomatik yeniden deploy eder (`render.yaml` içindeki `branch`).
 
 ## Arayüz akışı
 
