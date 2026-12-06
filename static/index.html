@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF8F1">
+  <title>FreshCheck — Meyven taze mi?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%233B6D11'/%3E%3Cg transform='translate(4 4) scale(.67)' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z'/%3E%3Cpath d='M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12'/%3E%3C/g%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Simge seti: tüm simgeler inline stroke SVG (emoji yok). <use href="#i-..."> ile kullanılır. -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></symbol>
+      <symbol id="i-image" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></symbol>
+      <symbol id="i-back" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-unsure" viewBox="0 0 24 24"><path d="M12 5v9"/><path d="M12 19h.01"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></symbol>
+      <symbol id="i-retry" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol>
+    </defs>
+  </svg>
+
+  <!-- Model yüklenemezse görünen kırmızı uyarı bandı -->
+  <div id="model-banner" class="banner" role="alert" hidden>
+    <svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>
+    <span><strong>Model yüklenemedi.</strong> Sunucu çalışıyor ama tahmin yapılamıyor.</span>
+  </div>
+
+  <main class="app">
+
+    <!-- ============ EKRAN 1 — ANA SAYFA ============ -->
+    <section id="screen-home" class="screen" aria-labelledby="home-title">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-logo"><svg class="ic" aria-hidden="true"><use href="#i-leaf"/></svg></span>
+          <span class="brand-name">FreshCheck</span>
+        </div>
+        <span class="pill-gray" id="model-pill">EfficientNet-B0</span>
+      </header>
+
+      <h1 id="home-title" class="hero-title">Meyven taze mi?</h1>
+      <p class="hero-sub">Fotoğrafını çek; meyvenin türünü ve taze mi çürük mü olduğunu saniyeler içinde öğren.</p>
+
+      <!-- Model seçici: iki modeli de denemek isteyenler için (seçim tarayıcıda hatırlanır) -->
+      <fieldset class="model-select">
+        <legend>Model</legend>
+        <div class="segmented">
+          <label><input type="radio" name="model" value="efficientnetb0" checked><span>EfficientNet-B0</span></label>
+          <label><input type="radio" name="model" value="resnet18"><span>ResNet-18</span></label>
+        </div>
+      </fieldset>
+
+      <!-- Kadraj alanı: dokununca kamera açılır, masaüstünde sürükle-bırak hedefi -->
+      <button type="button" id="dropzone" class="dropzone" aria-describedby="dz-sub">
+        <span class="dz-icon"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></span>
+        <span class="dz-title">Meyveyi kadraja al</span>
+        <span class="dz-sub" id="dz-sub">Tek bir meyveyi, düz ve açık renkli bir zeminde yakından çek</span>
+      </button>
+
+      <button type="button" id="btn-camera" class="btn btn-primary btn-lg">
+        <svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg>Fotoğraf çek
+      </button>
+      <button type="button" id="btn-gallery" class="btn btn-secondary">
+        <svg class="ic" aria-hidden="true"><use href="#i-image"/></svg>Galeriden seç
+      </button>
+
+      <!-- Gizli dosya seçiciler: biri kamerayı, diğeri galeriyi açar -->
+      <input type="file" id="input-camera" accept="image/*" capture="environment" hidden>
+      <input type="file" id="input-gallery" accept="image/*" hidden>
+
+      <div class="card">
+        <h2 class="card-title">İyi bir sonuç için</h2>
+        <ul class="pills">
+          <li class="pill pill-green">Tek meyve</li>
+          <li class="pill pill-green">Aydınlık ortam</li>
+          <li class="pill pill-green">Düz zemin</li>
+          <li class="pill pill-green">Yakından çekim</li>
+        </ul>
+      </div>
+
+      <footer class="home-foot">
+        <p>Çilek · Elma · Muz · Nar · Portakal · Üzüm</p>
+        <p id="foot-acc">12 sınıf</p><!-- doğruluk /health gelince eklenir -->
+      </footer>
+    </section>
+
+    <!-- ============ EKRAN 2 — ANALİZ EDİLİYOR ============ -->
+    <section id="screen-analyze" class="screen" aria-labelledby="analyze-title" hidden>
+      <header class="topbar topbar-nav">
+        <button type="button" class="btn-icon" id="analyze-back" aria-label="Geri">
+          <svg class="ic" aria-hidden="true"><use href="#i-back"/></svg>
+        </button>
+        <h1 id="analyze-title" class="nav-title">Analiz ediliyor</h1>
+      </header>
+
+      <div class="preview preview-scan">
+        <img id="analyze-img" alt="Seçilen fotoğraf">
+        <div class="scan-frame" aria-hidden="true"><div class="scan-line"></div></div>
+        <span class="size-pill" id="analyze-size">—</span>
+      </div>
+
+      <div class="card" aria-live="polite">
+        <div class="progress-head">
+          <span class="progress-title">Model çalışıyor…</span>
+          <span class="progress-pct" id="progress-pct">%0</span>
+        </div>
+        <div class="bar" role="progressbar" aria-label="Analiz ilerlemesi" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar">
+          <div class="bar-fill" id="progress-fill" style="--w:0%; --c:#639922"></div>
+        </div>
+        <ol class="steps">
+          <li class="step" data-step="1"><span class="step-ic"></span>Fotoğraf yüklendi</li>
+          <li class="step" data-step="2"><span class="step-ic"></span>Görüntü hazırlandı (224 × 224)</li>
+          <li class="step" data-step="3"><span class="step-ic"></span>Tazelik kontrol ediliyor</li>
+        </ol>
+      </div>
+
+      <div class="bottom">
+        <button type="button" id="btn-cancel" class="btn btn-secondary">İptal et</button>
+      </div>
+    </section>
+
+    <!-- ============ EKRAN 3 — SONUÇ ============ -->
+    <section id="screen-result" class="screen" aria-labelledby="result-title" hidden>
+      <header class="topbar topbar-nav">
+        <button type="button" class="btn-icon" id="result-back" aria-label="Ana sayfaya dön">
+          <svg class="ic" aria-hidden="true"><use href="#i-back"/></svg>
+        </button>
+        <h1 id="result-title" class="nav-title">Sonuç</h1>
+      </header>
+
+      <div class="preview" id="result-preview">
+        <img id="result-img" alt="Analiz edilen fotoğraf">
+      </div>
+
+      <!-- Sonuç kartı (taze / çürük / emin değilim) — içerik app.js ile doldurulur -->
+      <div id="result-ok" tabindex="-1">
+        <div class="card result-card">
+          <div class="result-head">
+            <h2 class="fruit" id="r-fruit">—</h2>
+            <span class="badge" id="r-badge"></span>
+          </div>
+          <div class="row-between">
+            <span class="muted">Güven</span>
+            <strong id="r-conf">—</strong>
+          </div>
+          <div class="bar"><div class="bar-fill" id="r-bar"></div></div>
+          <p class="result-text" id="r-text"></p>
+          <ul class="pills" id="r-tips" hidden>
+            <li class="pill pill-amber">Meyveyi yaklaştır</li>
+            <li class="pill pill-amber">Işığı artır</li>
+            <li class="pill pill-amber">Tek meyve çek</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <div class="row-between details-head">
+            <h2 class="card-title">Detaylar</h2>
+            <span class="muted small" id="r-meta"></span>
+          </div>
+          <ul class="probs" id="r-probs"></ul>
+          <button type="button" class="link-btn" id="r-toggle" aria-expanded="false" aria-controls="r-probs">Tümünü göster</button>
+        </div>
+      </div>
+
+      <!-- Hata kartı: istek başarısız olursa sonuç yerine bu görünür -->
+      <div id="result-error" class="card error-card" role="alert" tabindex="-1" hidden>
+        <div class="error-head">
+          <svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg>
+          <h2>Analiz yapılamadı</h2>
+        </div>
+        <p id="error-msg"></p>
+        <button type="button" id="btn-retry" class="btn btn-danger">
+          <svg class="ic" aria-hidden="true"><use href="#i-retry"/></svg>Tekrar dene
+        </button>
+      </div>
+
+      <div class="bottom">
+        <button type="button" id="btn-other" class="btn btn-secondary" hidden>
+          <svg class="ic" aria-hidden="true"><use href="#i-retry"/></svg><span id="btn-other-label">ResNet-18 ile dene</span>
+        </button>
+        <button type="button" id="btn-new" class="btn btn-primary btn-lg">
+          <svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg><span id="btn-new-label">Yeni fotoğraf çek</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Model dosyaları büyük: Git LFS ile sakla (HF Spaces de bunu bekler)
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
