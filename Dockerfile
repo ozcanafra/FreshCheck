@@ -25,4 +25,5 @@ COPY --chown=user static ./static
 COPY --chown=user freshcheck_model_paketi ./freshcheck_model_paketi
 
 EXPOSE 7860
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "7860"]
+# Render gibi platformlar portu PORT ile bildirir; yoksa HF Spaces'in 7860'ı kullanılır.
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-7860}"]

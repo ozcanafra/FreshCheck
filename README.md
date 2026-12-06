@@ -150,6 +150,27 @@ ngrok'un verdiği `https://....ngrok-free.app` adresini telefonda aç.
 (Not: `<input capture>` çoğu telefonda HTTP üzerinde de kamera uygulamasını açar;
 yine de demo için HTTPS en güvenilir yoldur. Hugging Face Spaces zaten HTTPS'tir.)
 
+### Yedek demo betiği (Windows): `demo.ps1`
+
+Space çalışmazsa demo bilgisayardan yapılır. Bir kerelik kurulum:
+
+```powershell
+winget install --id Ngrok.Ngrok -e --source winget
+ngrok config add-authtoken <TOKEN>   # https://dashboard.ngrok.com/get-started/your-authtoken
+```
+
+Demo günü tek komut:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\demo.ps1
+```
+
+Betik uygulamayı başlatır, `/health` ile iki modelin yüklendiğini gösterir, ngrok
+tünelini açar ve HTTPS adresini ekrana yazıp panoya kopyalar. Ctrl+C ikisini birlikte
+kapatır. Günlükler `%TEMP%\freshcheck-demo\` klasöründedir. Ücretsiz ngrok, sitenin ilk
+açılışında bir uyarı sayfası gösterir; "Visit Site" düğmesine basmak yeterlidir.
+Demo boyunca bilgisayar açık, uykuya geçmeyecek şekilde ve internete bağlı kalmalıdır.
+
 ## Model seçimi (EfficientNet-B0 / ResNet-18)
 
 İki model de sunucu açılırken yüklenir; kullanıcı ana sayfadaki **Model** seçicisinden
@@ -213,6 +234,22 @@ otomatik ayarlar:
 `git lfs ls-files` komutuyla modellerin LFS'te olduğunu doğrulayabilirsin. Git LFS'i
 `git add`'den **önce** kurmayı unutma; aksi hâlde dosyalar normal git nesnesi olarak
 eklenir (`git rm --cached` ile çıkarıp tekrar ekle).
+
+## Render'a deploy (ücretsiz, bilgisayar kapalıyken de açık)
+
+Repo GitHub'da olmalı. Kökteki `render.yaml` ayarları hazır tutar (Docker, ücretsiz plan,
+Frankfurt, sağlık kontrolü `/health`).
+
+1. https://render.com → **GitHub ile giriş**.
+2. **New → Blueprint** → repoyu seç → **Apply**.
+3. Derleme bitince adres `https://freshcheck-xxxx.onrender.com` biçimindedir.
+
+Notlar:
+- Konteyner portu Render'ın verdiği `PORT` değişkeninden okur, yoksa 7860 kullanır;
+  aynı Dockerfile HF Spaces'te de çalışır.
+- Ücretsiz plan 15 dakika trafik gelmezse uyur; ilk istek yaklaşık 1 dakika sürer.
+  **Demodan 2–3 dakika önce siteyi bir kez açın.**
+- `main` dalına her push otomatik yeniden deploy eder.
 
 ## Arayüz akışı
 

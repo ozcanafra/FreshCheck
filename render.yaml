@@ -1,0 +1,8 @@
+# Render Blueprint: Dashboard → New → Blueprint → bu repoyu seç.
+services:
+  - type: web
+    name: freshcheck
+    runtime: docker
+    plan: free
+    region: frankfurt
+    healthCheckPath: /health
