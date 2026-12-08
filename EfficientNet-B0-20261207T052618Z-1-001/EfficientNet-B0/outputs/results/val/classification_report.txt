@@ -1,0 +1,18 @@
+                precision    recall  f1-score   support
+
+   curuk_cilek     0.9867    0.9867    0.9867        75
+    curuk_elma     1.0000    1.0000    1.0000        75
+     curuk_muz     1.0000    1.0000    1.0000        75
+     curuk_nar     1.0000    1.0000    1.0000        75
+curuk_portakal     1.0000    0.9867    0.9933        75
+    curuk_uzum     0.9726    0.9467    0.9595        75
+    taze_cilek     1.0000    0.9867    0.9933        75
+     taze_elma     1.0000    1.0000    1.0000        75
+      taze_muz     1.0000    1.0000    1.0000        75
+      taze_nar     1.0000    1.0000    1.0000        75
+ taze_portakal     0.9868    1.0000    0.9934        75
+     taze_uzum     0.9487    0.9867    0.9673        75
+
+      accuracy                         0.9911       900
+     macro avg     0.9912    0.9911    0.9911       900
+  weighted avg     0.9912    0.9911    0.9911       900

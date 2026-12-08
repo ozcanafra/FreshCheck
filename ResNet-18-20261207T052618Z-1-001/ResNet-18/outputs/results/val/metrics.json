@@ -1,0 +1,18 @@
+{
+  "split": "val",
+  "n_samples": 900,
+  "loss": 0.0441377694076962,
+  "accuracy": 0.99,
+  "macro_precision": 0.9901435098803519,
+  "macro_recall": 0.9900000000000001,
+  "macro_f1": 0.989991104469981,
+  "weighted_f1": 0.9899911044699808,
+  "binary_accuracy": 0.9911111111111112,
+  "binary_precision_curuk": 0.9977477477477478,
+  "binary_recall_curuk": 0.9844444444444445,
+  "binary_f1_curuk": 0.9910514541387024,
+  "errors_total": 9,
+  "errors_freshness_only": 8,
+  "errors_fruit_only": 1,
+  "errors_both": 0
+}

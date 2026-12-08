@@ -1,0 +1,72 @@
+Cihaz: NVIDIA GeForce RTX 4060 Laptop GPU
+Model: EfficientNet-B0
+Sınıflar (12): ['curuk_cilek', 'curuk_elma', 'curuk_muz', 'curuk_nar', 'curuk_portakal', 'curuk_uzum', 'taze_cilek', 'taze_elma', 'taze_muz', 'taze_nar', 'taze_portakal', 'taze_uzum']
+Görsel sayısı -> train 4200 | val 900 | test 900
+Parametre: toplam 4,022,920 | eğitilen (features[6–8] + classifier) 3,171,112 (%79)
+Epoch 01/50 | train loss 0.8338 acc 0.7998 | val loss 0.1620 acc 0.9633 macroF1 0.9634 | lr 1.0e-04/1.0e-03 | 84.7s  * en iyi
+Epoch 02/50 | train loss 0.1360 acc 0.9657 | val loss 0.0771 acc 0.9756 macroF1 0.9755 | lr 1.0e-04/1.0e-03 | 15.6s  * en iyi
+Epoch 03/50 | train loss 0.0686 acc 0.9819 | val loss 0.0728 acc 0.9767 macroF1 0.9766 | lr 1.0e-04/1.0e-03 | 16.5s  * en iyi
+Epoch 04/50 | train loss 0.0364 acc 0.9938 | val loss 0.0477 acc 0.9856 macroF1 0.9855 | lr 9.9e-05/9.9e-04 | 8.6s  * en iyi
+Epoch 05/50 | train loss 0.0306 acc 0.9936 | val loss 0.0397 acc 0.9856 macroF1 0.9856 | lr 9.8e-05/9.8e-04 | 8.1s  * en iyi
+Epoch 06/50 | train loss 0.0226 acc 0.9945 | val loss 0.0444 acc 0.9822 macroF1 0.9822 | lr 9.8e-05/9.8e-04 | 7.4s
+Epoch 07/50 | train loss 0.0209 acc 0.9948 | val loss 0.0464 acc 0.9833 macroF1 0.9833 | lr 9.7e-05/9.6e-04 | 7.3s
+Epoch 08/50 | train loss 0.0164 acc 0.9952 | val loss 0.0517 acc 0.9856 macroF1 0.9855 | lr 9.5e-05/9.5e-04 | 7.3s
+Epoch 09/50 | train loss 0.0143 acc 0.9957 | val loss 0.0381 acc 0.9889 macroF1 0.9889 | lr 9.4e-05/9.4e-04 | 7.2s  * en iyi
+Epoch 10/50 | train loss 0.0135 acc 0.9962 | val loss 0.0399 acc 0.9867 macroF1 0.9867 | lr 9.2e-05/9.2e-04 | 7.0s
+Epoch 11/50 | train loss 0.0116 acc 0.9967 | val loss 0.0289 acc 0.9878 macroF1 0.9878 | lr 9.1e-05/9.0e-04 | 7.2s
+Epoch 12/50 | train loss 0.0113 acc 0.9960 | val loss 0.0488 acc 0.9844 macroF1 0.9844 | lr 8.9e-05/8.9e-04 | 15.7s
+Epoch 13/50 | train loss 0.0112 acc 0.9976 | val loss 0.0364 acc 0.9856 macroF1 0.9855 | lr 8.7e-05/8.6e-04 | 17.4s
+Epoch 14/50 | train loss 0.0071 acc 0.9983 | val loss 0.0316 acc 0.9878 macroF1 0.9878 | lr 8.4e-05/8.4e-04 | 15.9s
+Epoch 15/50 | train loss 0.0057 acc 0.9988 | val loss 0.0372 acc 0.9856 macroF1 0.9855 | lr 8.2e-05/8.2e-04 | 15.7s
+Epoch 16/50 | train loss 0.0069 acc 0.9976 | val loss 0.0433 acc 0.9856 macroF1 0.9855 | lr 8.0e-05/7.9e-04 | 17.9s
+Epoch 17/50 | train loss 0.0059 acc 0.9983 | val loss 0.0334 acc 0.9889 macroF1 0.9889 | lr 7.7e-05/7.7e-04 | 7.1s  * en iyi
+Epoch 18/50 | train loss 0.0085 acc 0.9979 | val loss 0.0465 acc 0.9811 macroF1 0.9811 | lr 7.4e-05/7.4e-04 | 8.0s
+Epoch 19/50 | train loss 0.0070 acc 0.9983 | val loss 0.0608 acc 0.9833 macroF1 0.9833 | lr 7.2e-05/7.1e-04 | 7.6s
+Epoch 20/50 | train loss 0.0045 acc 0.9993 | val loss 0.0415 acc 0.9856 macroF1 0.9855 | lr 6.9e-05/6.8e-04 | 8.0s
+Epoch 21/50 | train loss 0.0050 acc 0.9988 | val loss 0.0418 acc 0.9867 macroF1 0.9866 | lr 6.6e-05/6.5e-04 | 7.6s
+Epoch 22/50 | train loss 0.0052 acc 0.9988 | val loss 0.0494 acc 0.9878 macroF1 0.9878 | lr 6.3e-05/6.2e-04 | 7.2s
+Epoch 23/50 | train loss 0.0041 acc 0.9988 | val loss 0.0426 acc 0.9889 macroF1 0.9889 | lr 6.0e-05/5.9e-04 | 7.2s  * en iyi
+Epoch 24/50 | train loss 0.0031 acc 0.9993 | val loss 0.0553 acc 0.9844 macroF1 0.9844 | lr 5.7e-05/5.6e-04 | 7.3s
+Epoch 25/50 | train loss 0.0034 acc 0.9995 | val loss 0.0464 acc 0.9856 macroF1 0.9855 | lr 5.4e-05/5.3e-04 | 7.8s
+Epoch 26/50 | train loss 0.0056 acc 0.9983 | val loss 0.0466 acc 0.9844 macroF1 0.9844 | lr 5.0e-05/5.0e-04 | 7.4s
+Epoch 27/50 | train loss 0.0031 acc 0.9990 | val loss 0.0452 acc 0.9867 macroF1 0.9867 | lr 4.7e-05/4.7e-04 | 7.1s
+Epoch 28/50 | train loss 0.0034 acc 0.9988 | val loss 0.0426 acc 0.9867 macroF1 0.9867 | lr 4.4e-05/4.4e-04 | 10.2s
+Epoch 29/50 | train loss 0.0031 acc 0.9993 | val loss 0.0447 acc 0.9900 macroF1 0.9900 | lr 4.1e-05/4.1e-04 | 7.7s  * en iyi
+Epoch 30/50 | train loss 0.0032 acc 0.9993 | val loss 0.0395 acc 0.9911 macroF1 0.9911 | lr 3.8e-05/3.8e-04 | 7.9s  * en iyi
+Epoch 31/50 | train loss 0.0039 acc 0.9986 | val loss 0.0380 acc 0.9878 macroF1 0.9878 | lr 3.5e-05/3.5e-04 | 16.2s
+Epoch 32/50 | train loss 0.0026 acc 0.9995 | val loss 0.0500 acc 0.9856 macroF1 0.9855 | lr 3.2e-05/3.2e-04 | 7.7s
+Epoch 33/50 | train loss 0.0028 acc 0.9988 | val loss 0.0476 acc 0.9878 macroF1 0.9878 | lr 2.9e-05/2.9e-04 | 6.9s
+Epoch 34/50 | train loss 0.0030 acc 0.9988 | val loss 0.0430 acc 0.9889 macroF1 0.9889 | lr 2.7e-05/2.6e-04 | 6.8s
+Epoch 35/50 | train loss 0.0021 acc 0.9995 | val loss 0.0525 acc 0.9867 macroF1 0.9867 | lr 2.4e-05/2.3e-04 | 6.7s
+Epoch 36/50 | train loss 0.0020 acc 0.9995 | val loss 0.0460 acc 0.9856 macroF1 0.9856 | lr 2.1e-05/2.1e-04 | 9.0s
+Epoch 37/50 | train loss 0.0043 acc 0.9981 | val loss 0.0487 acc 0.9856 macroF1 0.9855 | lr 1.9e-05/1.8e-04 | 16.8s
+Epoch 38/50 | train loss 0.0012 acc 1.0000 | val loss 0.0422 acc 0.9878 macroF1 0.9878 | lr 1.7e-05/1.6e-04 | 16.4s
+Epoch 39/50 | train loss 0.0031 acc 0.9990 | val loss 0.0473 acc 0.9867 macroF1 0.9867 | lr 1.4e-05/1.4e-04 | 16.8s
+Epoch 40/50 | train loss 0.0024 acc 0.9988 | val loss 0.0405 acc 0.9900 macroF1 0.9900 | lr 1.2e-05/1.2e-04 | 17.2s
+Epoch 41/50 | train loss 0.0018 acc 0.9993 | val loss 0.0442 acc 0.9889 macroF1 0.9889 | lr 1.0e-05/9.6e-05 | 17.8s
+Epoch 42/50 | train loss 0.0015 acc 0.9998 | val loss 0.0376 acc 0.9889 macroF1 0.9889 | lr 8.7e-06/7.9e-05 | 13.8s
+Epoch 43/50 | train loss 0.0019 acc 0.9995 | val loss 0.0379 acc 0.9889 macroF1 0.9889 | lr 7.1e-06/6.3e-05 | 14.1s
+Epoch 44/50 | train loss 0.0015 acc 0.9998 | val loss 0.0410 acc 0.9889 macroF1 0.9889 | lr 5.7e-06/4.9e-05 | 8.8s
+Epoch 45/50 | train loss 0.0015 acc 0.9998 | val loss 0.0451 acc 0.9867 macroF1 0.9867 | lr 4.5e-06/3.6e-05 | 7.9s
+Epoch 46/50 | train loss 0.0012 acc 0.9998 | val loss 0.0423 acc 0.9867 macroF1 0.9866 | lr 3.4e-06/2.5e-05 | 7.1s
+Epoch 47/50 | train loss 0.0015 acc 0.9993 | val loss 0.0435 acc 0.9878 macroF1 0.9878 | lr 2.6e-06/1.7e-05 | 6.9s
+Epoch 48/50 | train loss 0.0017 acc 0.9995 | val loss 0.0402 acc 0.9889 macroF1 0.9889 | lr 1.9e-06/9.8e-06 | 6.9s
+Epoch 49/50 | train loss 0.0021 acc 0.9990 | val loss 0.0397 acc 0.9889 macroF1 0.9889 | lr 1.4e-06/4.9e-06 | 7.0s
+Epoch 50/50 | train loss 0.0018 acc 0.9995 | val loss 0.0434 acc 0.9878 macroF1 0.9878 | lr 1.1e-06/2.0e-06 | 14.7s
+
+Eğitim bitti: 9.9 dk. En iyi epoch 30 (val Macro-F1 0.9911, val loss 0.0395)
+
+En iyi model sonuçları (val iyimserdir; NİHAİ sonuç = test):
+
+                         val    test
+accuracy              0.9911  0.9867
+macro_precision       0.9912  0.9871
+macro_recall          0.9911  0.9867
+macro_f1              0.9911  0.9867
+weighted_f1           0.9911  0.9867
+loss                  0.0395  0.0432
+binary_accuracy       0.9922  0.9889
+errors_total          8.0000 12.0000
+errors_freshness_only 7.0000  9.0000
+errors_fruit_only     1.0000  2.0000
+errors_both           0.0000  1.0000

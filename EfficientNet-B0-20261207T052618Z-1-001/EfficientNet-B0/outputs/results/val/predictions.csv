@@ -1,0 +1,901 @@
+path,true,pred,confidence,correct
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\147.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\154.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\286.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\364.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\374.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\527.png,curuk_cilek,curuk_cilek,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\565.png,curuk_cilek,curuk_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\6626498a0f61a69c22aaa9fa.png,curuk_cilek,curuk_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\788.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\837.png,curuk_cilek,curuk_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\873.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\887.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\901.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\916.png,curuk_cilek,curuk_cilek,0.9977,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Bal sarısı zeminde pamuksu küflü çilek-9.png,curuk_cilek,curuk_cilek,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Beyaz küflü tombul çilek-8.png,curuk_cilek,curuk_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Beyaz küflü çilek, buz mavisi zeminde-20.png",curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Buz mavisi camda çürümüş çilek-13.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Buz mavisi mozaik bantta çürümüş çilek-19.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Ceviz kahvesi yüzeyde küflü çilek-22.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Gri küflü sivri çilek-8.png,curuk_cilek,curuk_cilek,0.9974,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Gri küflü çilek, hardal taş üzerinde-14.png",curuk_cilek,curuk_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Gri küflü çilek, mor mozaik üzerinde-24.png",curuk_cilek,curuk_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Gri küflü çilek, siyah ahşapta-17.png",curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Gri küflü çilek-14.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Gri küflü çürük çilek-3.png,curuk_cilek,curuk_cilek,0.9659,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Kahverengi çürük çilek, yeşil zeminde-18.png",curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Kahverengi çürüklü çilek-2.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Kararmış çanak üzerinde küflü çilek-20.png,curuk_cilek,curuk_cilek,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Küflü çilek ve bambu zemin-8.png,curuk_cilek,curuk_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Küflü çilek, sarı kadife üzerinde-11.png",curuk_cilek,curuk_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Küflü çilek, yeşil terrazzo üzerinde-2.png",curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Limon sarısı ketende küflü çilek-13.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Mavi tabakta ucu kararan çilek-5.png,curuk_cilek,curuk_cilek,0.9953,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Mavi zeminde küflü ters çilek-28.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Mor mozaik üstünde çürümüş çilek-13.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Mor zeminde kalp şeklinde çürümüş çilek-25.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Nane yeşili zeminde çürük çilek-8.png,curuk_cilek,curuk_cilek,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Sarı mozaik kenarında çürük çilek-3.png,curuk_cilek,curuk_cilek,0.9996,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Tek çürük çilek, yeşil zemin-8.png",curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Turkuaz metalde gri küflü çilek-13.png,curuk_cilek,curuk_cilek,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Yan Yatan Çürük Çilek-24.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Yan yatmış çürük çilek-22.png,curuk_cilek,curuk_cilek,0.9622,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\depositphotos_79604910-stock-photo-strawberry-rotten-on-wood-vintage.png,curuk_cilek,curuk_uzum,0.8669,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\grup-gokkusagi-cileklerin-alt-kisminin-ezilmis-oldugunu-ve-icinden-tas-ciktigini-fark-ettim-1.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\istockphoto-962841888-612x612.png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (1).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (101).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (135).png,curuk_cilek,curuk_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (14).png,curuk_cilek,curuk_cilek,0.9984,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (147).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (149).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (16).png,curuk_cilek,curuk_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (166).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (171).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (180).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (28).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (29).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (30).png,curuk_cilek,curuk_cilek,0.9683,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (31).png,curuk_cilek,curuk_cilek,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (35).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (380).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (393).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (405).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (48).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (5).png,curuk_cilek,curuk_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (50).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (56).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (57).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (59).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (7).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (71).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (74).png,curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\rottenStrawberry (92).png,curuk_cilek,curuk_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_cilek\Çürük çilek, buz mavisi keçe üzerinde-2.png",curuk_cilek,curuk_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.16.18 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.18.13 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.19.15 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.36.21 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.41.23 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.45.09 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.46.52 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.47.13 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.47.27 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.53.20 PM.png,curuk_elma,curuk_elma,0.9949,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.55.27 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.56.16 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 2.57.26 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 3.02.51 PM.png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-07 at 3.04.41 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.24.09 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.24.31 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.26.34 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.27.44 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.31.16 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.35.03 PM.png,curuk_elma,curuk_elma,0.9907,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.37.19 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.39.02 PM.png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.40.13 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.41.54 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.45.58 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.47.37 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.48.15 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.51.43 PM.png,curuk_elma,curuk_elma,0.9969,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\Screen Shot 2018-06-08 at 2.51.55 PM.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\depositphotos_907301186-stock-photo-rotten-apple-isolated-white-background.png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (101).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (107).png,curuk_elma,curuk_elma,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (11).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (113).png,curuk_elma,curuk_elma,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (120).png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (149).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (185).png,curuk_elma,curuk_elma,0.9988,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (199).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (2).png,curuk_elma,curuk_elma,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (20).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (24).png,curuk_elma,curuk_elma,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (291).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (312).png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (318).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (32).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (35).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (418).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (432).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (458).png,curuk_elma,curuk_elma,0.6181,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (461).png,curuk_elma,curuk_elma,0.9890,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (47).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (484).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (494).png,curuk_elma,curuk_elma,0.9973,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (499).png,curuk_elma,curuk_elma,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (556).png,curuk_elma,curuk_elma,0.9874,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (562).png,curuk_elma,curuk_elma,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (578).png,curuk_elma,curuk_elma,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (7).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (76).png,curuk_elma,curuk_elma,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rottenApple (99).png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_002.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_003.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_010.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_023.png,curuk_elma,curuk_elma,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_025.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_032.png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_037.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_044.png,curuk_elma,curuk_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_056.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_058.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_060.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_084.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\rotten_apple_099.png,curuk_elma,curuk_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_elma\stock-photo-rotten-apple.png,curuk_elma,curuk_elma,0.9974,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Arduvaz tezgahta ağır çürümüş muz-9.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Bambu tezgahta çürüyen diyagonal muz-21.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Ceviz masada hafif lekeli muz-18.png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Ceviz tezgâhta lekeli muz-35.png,curuk_muz,curuk_muz,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Grafit yüzeyde lekeli, çürüyen muz-15.png",curuk_muz,curuk_muz,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Gri kuvars tezgahta lekeli muz-5.png,curuk_muz,curuk_muz,0.9999,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Kararmış muz, lavanta ve ceviz paneller arasında-28.png",curuk_muz,curuk_muz,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Karo tezgâhta hafif çürümüş muz-6.png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Kestane masada kararmış muz-29.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Lavanta fayans üzerinde çürümüş muz-26.png,curuk_muz,curuk_muz,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Mozaik zeminde lekeli muz-17.png,curuk_muz,curuk_muz,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 8.49.52 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 8.49.59 PM.png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 8.50.54 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 8.54.58 PM.png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 8.57.04 PM.png,curuk_muz,curuk_muz,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 8.57.34 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.02.24 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.03.25 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.04.08 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.05.21 PM.png,curuk_muz,curuk_muz,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.05.43 PM.png,curuk_muz,curuk_muz,0.9983,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.07.08 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.07.35 PM.png,curuk_muz,curuk_muz,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.08.00 PM.png,curuk_muz,curuk_muz,0.9985,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.09.22 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.10.27 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.10.45 PM.png,curuk_muz,curuk_muz,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.11.43 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.11.58 PM.png,curuk_muz,curuk_muz,0.9926,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.12.32 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.13.39 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.16.53 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.17.19 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.17.27 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.20.20 PM.png,curuk_muz,curuk_muz,0.9962,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.22.37 PM.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.25.04 PM.png,curuk_muz,curuk_muz,0.9973,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.25.46 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.27.31 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.27.46 PM.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Screen Shot 2018-06-12 at 9.28.09 PM.png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Yan duran benekli muz-29.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\Zigzag fayanslar üzerinde lekeli muz-1.png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\curuk-sandiginiz-kararmis-muzlar-tam-bir-sifa-kaynagi-3e067c.png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (103).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (109).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (110).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (111).png,curuk_muz,curuk_muz,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (123).png,curuk_muz,curuk_muz,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (134).png,curuk_muz,curuk_muz,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (161).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (171).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (172).png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (191).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (193).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (195).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (2).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (243).png,curuk_muz,curuk_muz,0.5942,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (274).png,curuk_muz,curuk_muz,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (291).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (31).png,curuk_muz,curuk_muz,0.9857,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (319).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (330).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (361).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (362).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (451).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (480).png,curuk_muz,curuk_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (486).png,curuk_muz,curuk_muz,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (49).png,curuk_muz,curuk_muz,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (516).png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (72).png,curuk_muz,curuk_muz,0.9985,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (74).png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (81).png,curuk_muz,curuk_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_muz\rottenBanana (97).png,curuk_muz,curuk_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Adaçayı zeminde çürümüş nar-2.png,curuk_nar,curuk_nar,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Buz mavisi zeminde çürük nar-26.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Doğal ışıkta yan yatmış çürük nar-7.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Doğal ışıkta çürümüş nar-6.png,curuk_nar,curuk_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Gri mozaik zeminde çürümüş nar-24.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Gün ışığında çürümüş bir nar-2.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Gün ışığında çürümüş nar-15.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Gün ışığında çürümüş nar-22.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Keten üzerinde çürümüş nar-4.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Koyu indigo kanvas üzerinde çürümüş nar-16.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Koyu zeminde çürümüş nar-10.png,curuk_nar,curuk_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Kıvrık taçlı çürük nar-1.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Mavi kanvas üzerinde çürüyen nar-11.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Mercan pembesi fonda çürümüş nar-11.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Mor ve pembe zeminde çürük nar-13.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Mozaik ve porselen üzerinde çürük nar-11.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Mozaik zeminde çürümüş nar-2.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Patinalı zeminde çürümüş nar-1.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Pembe taçlı çürümüş nar-28.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Pembe zeminde çürümüş nar-5.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (103).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (119).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (139).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (14).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (146).png,curuk_nar,curuk_nar,0.9984,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (149).png,curuk_nar,curuk_nar,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (163).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (171).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (173).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (174).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (179).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (193).png,curuk_nar,curuk_nar,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (194).png,curuk_nar,curuk_nar,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (3).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (30).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (47).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (49).png,curuk_nar,curuk_nar,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (56).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (61).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (68).png,curuk_nar,curuk_nar,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (7).png,curuk_nar,curuk_nar,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (78).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (83).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\RottenPomegranate (90).png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Taçtan çöken çürük nar-11.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Taş üstünde çürümüş nar-3.png,curuk_nar,curuk_nar,0.9733,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Terrazzo zeminde yana yatmış çürümüş nar-19.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Terrazzo zeminde çürümüş nar-16.png,curuk_nar,curuk_nar,0.9989,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Tozlu zeminde çürümüş nar-3.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Yere yan yatmış çürük nar-27.png,curuk_nar,curuk_nar,0.9974,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Yeşil metal üstünde çürük nar-28.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Yeşil-sarı zeminde çürümüş nar-6.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çatlak taçlı çürük nar-22.png,curuk_nar,curuk_nar,0.9997,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürük nar, gri kanvas ve lila seramik-21.png",curuk_nar,curuk_nar,0.9998,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürük nar, yeşil taş ve kiremit-9.png",curuk_nar,curuk_nar,0.9999,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş Nar, Somon Ahşap ve Kobalt Kumaş-20.png",curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar ve kabartmalı mozaik zemin-20.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar ve yeşil yüzeyler-3.png,curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, buz mavisi sıva-7.png",curuk_nar,curuk_nar,0.9999,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, buz mavisi ve vişne mozaiği-13.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, gül mozaik ve lila keçe-4.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, hardal ahşap ve mavi mozaik-6.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, hardal ve vişne zeminde-8.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, keten ve kil dokusu-20.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, lastik ve patinalı metal-22.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, mozaik ve patinalı çinko-9.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, petrol mavisi zeminde-19.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, turuncu ahşap ve kobalt kumaş-26.png",curuk_nar,curuk_nar,0.9998,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, yeşil ahşap, mavi kumaş-3.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, yeşil ve hardal zemin-25.png",curuk_nar,curuk_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş nar, çam ahşabı ve kobalt mozaik-25.png",curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş narın doğal ışıkta portresi-14.png,curuk_nar,curuk_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş narın doğal ışıkta portresi-28.png,curuk_nar,curuk_nar,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\Çürümüş narın üstten görünüşü-21.png,curuk_nar,curuk_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_nar\İndigo ve fildişi fonda çürümüş nar-15.png,curuk_nar,curuk_nar,0.9993,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Bakır tepside çürümüş, küflü portakal-3.png",curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Beton üzerinde küflenmiş çürük portakal-17.png,curuk_portakal,curuk_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Bordo Masada Çürüyen Portakal-33.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Doğal ışıkta çürüyen portakal-18.png,curuk_portakal,curuk_portakal,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Ekran görüntüsü 2026-11-23 170501.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Ekran görüntüsü 2026-11-23 170505.png,curuk_portakal,curuk_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Güneş ışığında çürümüş portakal-7.png,curuk_portakal,curuk_portakal,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Jade tezgâhta çürüyen tek portakal-1 (1).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Kraft kâğıt üzerinde çürümüş portakal-11.png,curuk_portakal,curuk_portakal,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Küflenmiş çürük portakal-31.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Mavi kayrakta çürüyen portakal-19.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Metal tezgâhta çürümüş portakal-23.png,curuk_portakal,curuk_portakal,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Meşe Masada Küflenmiş Portakal-20.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Mozaik duvar önünde küflü portakal-26.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Pembe duvar önünde çürüyen portakal-29.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.18.41 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.21.35 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.23.19 PM.png,curuk_portakal,taze_portakal,0.9448,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.23.54 PM.png,curuk_portakal,curuk_portakal,0.9593,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.25.38 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.26.02 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.27.12 PM.png,curuk_portakal,curuk_portakal,0.7707,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.28.28 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.29.03 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.29.21 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.32.55 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.36.53 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.39.29 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.41.22 PM.png,curuk_portakal,curuk_portakal,0.9990,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.43.31 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.44.06 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.44.29 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.45.12 PM.png,curuk_portakal,curuk_portakal,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.45.47 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Screen Shot 2018-06-12 at 11.47.08 PM.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Traverten Üzerinde Çürümüş Portakal-15.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\Zeytin tezgâhında küflü portakal-9.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\depositphotos_12646702-stock-photo-rotten-orange-isolated-on-white.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\depositphotos_80389890-stock-photo-img-0454.png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\pngtree-rotten-orange-contaminate-spoilage-food-photo-picture-image_9573331.png,curuk_portakal,curuk_portakal,0.9981,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (1).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (100).png,curuk_portakal,curuk_portakal,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (125).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (142).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (147).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (154).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (157).png,curuk_portakal,curuk_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (163).png,curuk_portakal,curuk_portakal,0.7222,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (173).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (222).png,curuk_portakal,curuk_portakal,0.5078,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (232).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (238).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (240).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (248).png,curuk_portakal,curuk_portakal,0.9535,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (25).png,curuk_portakal,curuk_portakal,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (252).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (263).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (319).png,curuk_portakal,curuk_portakal,0.9985,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (347).png,curuk_portakal,curuk_portakal,0.9962,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (349).png,curuk_portakal,curuk_portakal,0.9974,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (366).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (38).png,curuk_portakal,curuk_portakal,0.9887,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (415).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (454).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (5).png,curuk_portakal,curuk_portakal,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (527).png,curuk_portakal,curuk_portakal,0.6605,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (531).png,curuk_portakal,curuk_portakal,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (547).png,curuk_portakal,curuk_portakal,0.9988,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (553).png,curuk_portakal,curuk_portakal,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (57).png,curuk_portakal,curuk_portakal,0.5443,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (65).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (7).png,curuk_portakal,curuk_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (80).png,curuk_portakal,curuk_portakal,0.9975,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (9).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_portakal\rottenOrange (92).png,curuk_portakal,curuk_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\32269cb4-cb37-4c5e-a640-c00e8b1b8e23_3072x4080.png,curuk_uzum,curuk_uzum,0.7642,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Bordo kâğıt üzerindeki çürüyen kırmızı üzüm-12.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Ceviz kahvesi zeminde çürümüş yeşil üzüm-11.png,curuk_uzum,curuk_uzum,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Doğal çürüme dokulu kırmızı üzüm makrosu-10.png,curuk_uzum,curuk_uzum,0.9988,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Doğal ışıkta çürük üzüm salkımı-25.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Doğal ışıkta çürümüş kırmızı üzümler-11.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Dört koyu üzümde belirgin çürüme-20.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Gemini_Generated_Image_5l1oup5l1oup5l1o (1).png,curuk_uzum,curuk_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Gemini_Generated_Image_5l1oup5l1oup5l1o (4).png,curuk_uzum,curuk_uzum,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Gemini_Generated_Image_7fjzdl7fjzdl7fjz.png,curuk_uzum,curuk_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Gemini_Generated_Image_efpqs8efpqs8efpq.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Gün ışığında çürümüş kırmızı üzüm-7.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Gün ışığında çürümüş kırmızı üzümler-8.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Hasarlı koyu mor üzüm salkımı-21.png,curuk_uzum,curuk_uzum,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Kahverengi kauçukta çürümüş yeşil üzüm-18.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Kahverengi çürüme izli yeşil üzüm salkımı-27.png,curuk_uzum,curuk_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Keten ve hardal metal köşesinde çürüyen üzüm-7.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Kiremit üzerinde çürümüş koyu mor üzüm salkımı-24.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Lekeli koyu mor üzüm salkımı-16.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Mat ve cam üzerinde iki çürük üzüm-2.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Mavi seramikte çürümüş üç kırmızı üzüm-16.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Mavi tuvalde dört ayrık üzüm-15.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Mavi-yeşil derzde dört lekeli üzüm-8.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Pus mavi bantta çürüyen üzümler-23.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (102).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (114).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (119).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (137).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (138).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (147).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (151).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (154).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (171).png,curuk_uzum,curuk_uzum,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (179).png,curuk_uzum,taze_uzum,0.9432,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (183).png,curuk_uzum,taze_uzum,0.9954,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (190).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (191).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (21).png,curuk_uzum,curuk_uzum,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (22).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (26).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (5).png,curuk_uzum,taze_uzum,0.9562,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (7).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (71).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (72).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (88).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\RottenGrape (95).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Saman üzerinde çürümüş mor üzüm-19.png,curuk_uzum,curuk_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Taş basamakta çürüyen kırmızı üzüm salkımı-10.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\images.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\istockphoto-1388857595-612x612.png,curuk_uzum,taze_uzum,0.9979,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş iki üzüm tanesi-12.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş iki üzüm tanesi-15.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kara üzüm salkımı-23.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzüm salkımı-13 (1).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzüm salkımı-15.png,curuk_uzum,curuk_uzum,0.9987,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzüm salkımı-9.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzüm tanesi-6 (1).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzüm yakın planı-18.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzümlerin yakın planı-10.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş kırmızı üzümlerin yakın planı-13.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş mor üzüm yakın planı-25.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş siyah üzüm salkımı-19.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş siyah üzüm-24.png,curuk_uzum,curuk_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş yeşil üzüm salkımı-5 (1).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş yeşil üzüm salkımı-7 (2).png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş yeşil üzüm ve pembe kuvars-6.png,curuk_uzum,curuk_uzum,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş yeşil üzüm, emaye ve çuval bezinde-3.png",curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş yeşil üzümün yakın çekimi-4.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş üzüm salkımı yakın çekim-12.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürümüş üç koyu mor üzüm-16.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürüyen Siyah Üzüm Salkımı-22.png,curuk_uzum,curuk_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürüyen koyu mor üzüm salkımı-21.png,curuk_uzum,curuk_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürüyen yeşil üzümler yakın planda-2.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürüyen üzüm salkımının makro görünümü-5.png,curuk_uzum,curuk_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\curuk_uzum\Çürüyen üç koyu mor üzüm-20.png,curuk_uzum,curuk_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\110.png,taze_cilek,taze_cilek,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\164.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\2017-12-02-09-14-54-576x384.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\308.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\352.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\360.png,taze_cilek,taze_cilek,0.9983,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\41.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\463.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\540.png,taze_cilek,taze_cilek,0.9988,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\572.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\576.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\584.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\585.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\681.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\683.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\690.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\777.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\866.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\870.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\880.png,taze_cilek,taze_cilek,0.9992,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Ardıç mozaik üzerinde eğik taze çilek-2.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Buz mavisi taşta taze çilek-1.png,taze_cilek,taze_cilek,0.9978,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Buz mavisi zeminde iri konik çilek-11.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Ekran görüntüsü 2026-11-23 173016.png,taze_cilek,taze_cilek,0.9989,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Ekran görüntüsü 2026-11-23 181310.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Ekran görüntüsü 2026-11-23 183533.png,taze_cilek,taze_cilek,0.9851,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Ekran görüntüsü 2026-11-23 185340.png,taze_cilek,taze_cilek,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Fildişi taşta uzun saplı küçük çilek-3.png,taze_cilek,taze_cilek,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Fresh-Strawberry-Quality-Strawberry-for-Sale.png,taze_cilek,curuk_cilek,0.6531,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Hardal kıvrımlı zeminde küçük çilek-4.png,taze_cilek,taze_cilek,0.9993,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Kiraz kırmızısı çilek, turkuaz karo üzerinde-12.png",taze_cilek,taze_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Konik çilek, bakır mozaikli terrazzo-25.png",taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Lavanta zeminde yan yatan çilek-7.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Leylak keten üzerinde kobalt şeritli taze çilek-6.png,taze_cilek,taze_cilek,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Mavi yivli zeminde ters duran çilek-11.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Mavi zeminde yana yatmış taze çilek-2.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Mor keten üzerinde konik çilek-10.png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Mozaik üzerinde yeşil çanaklı çilek-28.png,taze_cilek,taze_cilek,0.9998,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Parlak konik çilek, buzlu cam üzerinde-25.png",taze_cilek,taze_cilek,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Petrol mavisi zeminde altın çekirdekli çilek-22.png,taze_cilek,taze_cilek,0.9929,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Petrol mavisi zeminde taze çilek-24.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Terrazzo zeminde yan duran minik çilek-22.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Terrazzo üzerinde sivri uçlu taze çilek-3.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Turkuaz şeritli taze çilek-27.png,taze_cilek,taze_cilek,0.9992,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Zeytin yeşili zeminde taze konik çilek-8.png,taze_cilek,taze_cilek,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\b4d24b1fc0597f742446535f758b6180.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (124).png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (125).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (131).png,taze_cilek,taze_cilek,0.9985,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (155).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (157).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (167).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (189).png,taze_cilek,taze_cilek,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (193).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (24).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (54).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (59).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (62).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (64).png,taze_cilek,taze_cilek,0.6315,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (93).png,taze_cilek,taze_cilek,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\freshStrawberry (96).png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\stock-photo-big-red-and-ripe-strawberry-in-hand-on-a-bed-garden.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\stock-photo-natural-strawberries-selling-in-a-market.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\stock-photo-ripe-red-strawberries-on-a-wooden-background.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\stock-photo-sweet-strawberry-heart.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Çam yeşili kâğıt üzerinde taze çilek-25.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Çam yeşili mozaik üzerinde taze çilek-25.png,taze_cilek,taze_cilek,0.9987,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Çam yeşili zeminde koyu kırmızı çilek-24.png,taze_cilek,taze_cilek,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Çanaklı, çekirdek dokulu taze çilek-24.png",taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Çelik mavisi zeminde taze çilek-11.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\Çelik mavisi zeminde yıldız çanaklı çilek-17.png,taze_cilek,taze_cilek,0.9911,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\İkindi ışığında parlak çilek-15.png,taze_cilek,taze_cilek,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\İndigo betonda altın çekirdekli çilek-24.png,taze_cilek,taze_cilek,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\İndigo mozaik üzerinde taze çilek-1.png,taze_cilek,taze_cilek,0.9984,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_cilek\İri koyu kırmızı yuvarlak çilek-6.png,taze_cilek,taze_cilek,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\133.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Bal masasında pembe yanaklı yeşil elma.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (1).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (10).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (124).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (131).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (138).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (146).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (15).png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (152).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (157).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (180).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (181).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (184).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (188).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (194).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (23).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (27).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (36).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (38).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (55).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\FreshApple (89).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Kum rengi fonda parlak kırmızı elma.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Kum tonlu zeminde doğal kızıl elma.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Lavanta duvar önünde benekli yeşil elma.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Sage fonda taze kırmızı elma.png,taze_elma,taze_elma,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.02.08 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.03.10 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.03.47 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.04.05 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.05.27 PM.png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.07.32 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.14.56 PM.png,taze_elma,taze_elma,0.9858,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.18.51 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.19.15 PM.png,taze_elma,taze_elma,0.5992,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.22.15 PM.png,taze_elma,taze_elma,0.7520,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.22.58 PM.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.25.37 PM.png,taze_elma,taze_elma,0.9986,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\Screen Shot 2018-06-08 at 5.26.41 PM.png,taze_elma,taze_elma,0.9864,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (227).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (267).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (269).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (428).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (452).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (455).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (489).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (541).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (576).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (581).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (636).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (651).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (663).png,taze_elma,taze_elma,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (685).png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (746).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (765).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (766).png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (767).png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (787).png,taze_elma,taze_elma,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (792).png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (798).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (802).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (814).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (815).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (821).png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (822).png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\freshApple (823).png,taze_elma,taze_elma,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_001.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_012.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_019.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_025.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_046.png,taze_elma,taze_elma,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_048.png,taze_elma,taze_elma,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\fresh_apple_087.png,taze_elma,taze_elma,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\golden_elma_700x700.png,taze_elma,taze_elma,0.5365,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_elma\istockphoto-475563601-612x612.png,taze_elma,taze_elma,0.8384,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\Ekran görüntüsü 2026-11-23 163913.png,taze_muz,taze_muz,0.9988,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\bunch-of-ripe-bananas-that-had-been-set-atop-a-kitchen-cutting-board-576x384.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\close-up-view-of-a-number-of-ripe-bananas-on-market-1152x830.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\depositphotos_227693522-stock-photo-fresh-bananas-isolated-white-background.png,taze_muz,taze_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\depositphotos_90051588-stock-photo-fresh-whole-bananas.png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (10).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (108).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (110).png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (118).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (119).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (12).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (125).png,taze_muz,taze_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (128).png,taze_muz,taze_muz,0.9993,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (130).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (144).png,taze_muz,taze_muz,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (149).png,taze_muz,taze_muz,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (151).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (152).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (154).png,taze_muz,taze_muz,0.9986,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (16).png,taze_muz,taze_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (16)_png.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (161).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (165).png,taze_muz,taze_muz,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (166).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (17).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (170).png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (182).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (19).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (210).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (22).png,taze_muz,taze_muz,0.9988,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (24).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (246).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (301).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (317).png,taze_muz,taze_muz,0.9986,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (33).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (37).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (386).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (40).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (40)_png.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (41).png,taze_muz,taze_muz,0.9992,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (429).png,taze_muz,taze_muz,0.9863,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (432).png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (437).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (44).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (52).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (70).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (72).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (74).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (76).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (78).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (79).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (8).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (84).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (84)_png.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (85).png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (93).png,taze_muz,taze_muz,0.9304,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\freshBanana (94).png,taze_muz,taze_muz,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_002.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_008.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_010.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_019.png,taze_muz,taze_muz,0.9421,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_020.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_026.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_051.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_055.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_067.png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_069.png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_071.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_073.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_080.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_082.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\fresh_banana_093.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\front-close-view-delicious-bananas-exotic-food.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\stock-photo-banana-bunch-and-slice-isolated-on-white-background-top-view-f.png,taze_muz,taze_muz,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_muz\stock-photo-banana-isolated-white-background.png,taze_muz,taze_muz,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Bakır mozaik üzerinde vişne kırmızısı nar-9.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Bakır ve bal tonlarında taze nar-24.png,taze_nar,taze_nar,0.9986,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Bakır çakıl üzerinde parlak nar-24.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Buz mavisi mantarlı nar-7.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Buz mavisi zeminde taçlı nar-25.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Eğik taçlı gül pembesi nar-17.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Fildişi ve petrol mavisi zeminde nar-11.png,taze_nar,taze_nar,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (101).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (108).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (118).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (122).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (125).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (129).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (136).png,taze_nar,taze_nar,0.9990,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (137).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (145).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (150).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (155).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (159).png,taze_nar,taze_nar,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (161).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (172).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (175).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (178).png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (198).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (21).png,taze_nar,taze_nar,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (27).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (30).png,taze_nar,taze_nar,0.9766,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (35).png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (36).png,taze_nar,taze_nar,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (86).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\FreshPomegranate (90).png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Gül kurusu bambu çıtalar arasında bordo nar-16.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Gül kurusu zeminde güneş yanıklı nar-24.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Gül kurusu şeritli zeminde taze nar-6.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Gün ışığında lavanta çinko üzerindeki tek nar-20.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Güneş yanıklı nar ve bal sarısı şerit-19.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Güneş yanıklı nar ve lavanta keçe-16.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Güneş yanıklı nar ve vişne mozaik-17.png,taze_nar,taze_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Güneş yanıklı nar, kobalt mavi zeminde-11.png",taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Hardal kâğıt üzerinde taçlı nar-6.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Hardal terrazzo üzerinde yakut nar-17.png,taze_nar,taze_nar,0.9992,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Hardal zeminde yakut nar-25.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\IMG_1891.png,taze_nar,taze_nar,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\IMG_1893.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\IMG_1896.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\IMG_1931.png,taze_nar,taze_nar,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\IMG_1935.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Karo üzerinde taze tuğla kırmızısı nar-15.png,taze_nar,taze_nar,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kiremit kırmızısı nar, terracotta karo üzerinde-13.png",taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kobalt mavili taçlı pembe nar-11.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kobalt yivler üzerinde güneş yanıklı nar-26.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kobalt zeminde pembe allıklı nar-9.png,taze_nar,taze_nar,0.9654,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kobalt zeminli pembe allıklı sarı nar-22.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Koyu zeminde tek taze nar-7.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kum pembesi camda bordo nar-15.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kurşuni taşta çizikli taze nar-21.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Kızıl allıklı krem kabuklu nar-18.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Lavanta taşta tek bordo nar-17.png,taze_nar,taze_nar,0.9904,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Leylak mozaikte taçlı taze nar-10.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Mavi ve pudra zeminde tek nar-10.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Mor ve bakır zeminde tek nar-21.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Patinalı zeminde güneş yanıklı nar-22.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Petrol mavisi keten üzerinde mercan nar-7.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Sabah ışığında taze bordo nar-19.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Yeşil şeritler arasında taze nar-26.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Yivli zeminde parlak kırmızı nar-5.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Zeytin yeşili zeminde bütün nar-1.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Zeytin yeşili zeminde kobalt mavili nar-12.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Zeytin yeşili zeminde tek nar-18.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Çam yeşili fonlu parlak nar-14.png,taze_nar,taze_nar,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\İki tonlu zeminde kiremit taçlı nar-9.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\İndigo mozaikli kum pembesi zeminde nar-22.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\İndigo zeminde leylak şeritli taze nar-25.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Şarap moru zeminde taze nar-11.png,taze_nar,taze_nar,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_nar\Şarap moru zeminde taçlı nar-24.png,taze_nar,taze_nar,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\2017-09-19-06-44-20-576x462.png,taze_portakal,taze_portakal,0.9991,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-12 at 11.53.33 PM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-12 at 11.55.00 PM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-12 at 11.55.37 PM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-12 at 11.55.42 PM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-12 at 11.56.02 PM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.04.26 AM.png,taze_portakal,taze_portakal,0.9989,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.06.10 AM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.07.32 AM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.13.35 AM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.15.27 AM.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.20.15 AM.png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\Screen Shot 2018-06-13 at 12.20.21 AM.png,taze_portakal,taze_portakal,0.9985,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (107).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (108).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (11).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (110).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (125).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (126).png,taze_portakal,taze_portakal,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (137).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (149).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (152).png,taze_portakal,taze_portakal,0.9458,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (156).png,taze_portakal,taze_portakal,0.9977,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (164).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (172).png,taze_portakal,taze_portakal,0.8497,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (173).png,taze_portakal,taze_portakal,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (173)_png.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (175).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (186).png,taze_portakal,taze_portakal,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (189).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (192).png,taze_portakal,taze_portakal,0.9980,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (193).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (198).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (198)_png.png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (201).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (210).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (212).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (218).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (220).png,taze_portakal,taze_portakal,0.9984,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (221).png,taze_portakal,taze_portakal,0.9987,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (239).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (24).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (251).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (253).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (264).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (27).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (294).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (296).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (3).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (304).png,taze_portakal,taze_portakal,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (304)_png.png,taze_portakal,taze_portakal,0.9996,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (31).png,taze_portakal,taze_portakal,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (46).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (49).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (53).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (56).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (56)_png.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (66).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (74).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (76).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (81).png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (85).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\freshOrange (87).png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_014.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_030.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_032.png,taze_portakal,taze_portakal,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_044.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_046.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_052.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_057.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_078.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_080.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_085.png,taze_portakal,taze_portakal,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_086.png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_portakal\fresh_orange_093.png,taze_portakal,taze_portakal,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\0x0-egede-taze-uzum-ihracati-158-milyon-dolari-gecti-1626420953202.png,taze_uzum,taze_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\2019-01-14-07-50-34-1152x864.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\2019-03-26-09-48-37-1152x768.png,taze_uzum,taze_uzum,0.8616,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\2020-07-17-09-50-49-1152x768.png,taze_uzum,taze_uzum,0.9936,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Adaçayı ahşapta bordo üzüm salkımı-23.png,taze_uzum,taze_uzum,0.9992,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Altın sarısı üzüm salkımı, çizgili metalde-10.png",taze_uzum,taze_uzum,0.9765,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Amber pembe taze üzüm salkımı-8.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Bakır mozaik üzerinde taze yeşil üzüm salkımı-17.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Bakır tuvalde sarı-yeşil üzüm salkımı-13.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Bakır ve çam yeşili zeminde üzüm salkımı-11.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Beyaz ahşapta taze mor üzüm salkımı-5.png,taze_uzum,taze_uzum,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Burgundy üzüm salkımı, gri-yeşil fonda-1.png",taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Buz mavisi zeminde taze üzüm salkımı-12.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Buzlu cam üzerinde taze üzüm salkımı-10.png,taze_uzum,taze_uzum,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Buzlu camda mor-siyah üzüm salkımı-4.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (1).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (100).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (103).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (131).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (140).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (164).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (185).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (190).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (36).png,taze_uzum,taze_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (43).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (65).png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (88).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (91).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\FreshGrape (96).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\IMG_1900.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\IMG_1903.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\IMG_1906.png,taze_uzum,taze_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\IMG_1912.png,taze_uzum,taze_uzum,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\IMG_1916.png,taze_uzum,taze_uzum,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\IMG_1958.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Kehribar pembesi kanatlı üzüm salkımı-3.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Kobalt metalde bal sarısı kumaşlı üzüm salkımı-11.png,taze_uzum,taze_uzum,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Kobalt zeminde zarif yeşil salkım-9.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Kobalt-kum pembesi zeminde yeşil üzüm salkımı-23.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Koyu kırmızı puslu üzüm salkımı-11.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Lavanta mozaikte altın üzüm salkımı-24.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Lavanta zeminde kehribar-pembe üzüm salkımı-13.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Lavanta zeminde lacivert üzüm salkımı-20.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Lila örtüde siyah üzüm salkımı-4.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Lilak metal ve gri vinilde üzüm salkımı-14.png,taze_uzum,taze_uzum,0.9998,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Mercan ve antrasit üzerinde siyah üzüm-13.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Mor zeminde taze sarı-yeşil üzüm salkımı-1.png,taze_uzum,taze_uzum,0.9994,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Pembe kanvas ve yeşil üzüm salkımı-2.png,taze_uzum,taze_uzum,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Pembe üzüm salkımı, mercan şeritli zemin-8.png",taze_uzum,taze_uzum,1.0000,True
+"C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Pembe üzüm salkımı, yeşil terrazzo üzerinde-14.png",taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Petrol mavisi kâğıt üzerinde yeşil üzüm salkımı-1.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Petrol mavisi zeminde taze üzüm salkımı-3.png,taze_uzum,taze_uzum,0.9997,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Puslu pembe-mor üzüm salkımı-23.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Renkli zeminde tek bordo üzüm salkımı-23.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Sabah ışığında siyah üzüm salkımı-2.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Saman beji zeminde taze üzüm salkımı-1.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Sarı-yeşil taze kesilmiş üzüm salkımı-16.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Somon ahşapta kehribar-pembe üzüm salkımı-5.png,taze_uzum,taze_uzum,0.9995,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Terrakota ve petrol mavisi üzerinde taze üzüm salkımı-2.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Terrazzo zeminde koyu kırmızı üzüm salkımı-19.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Terrazzo Üzerinde Taze Pembe Üzüm Salkımı-9.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Yeşil mozaik üzerinde pembe üzüm salkımı-12.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Zeytin metal ve porselen karoda üzüm salkımı-8.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Zeytin metal üzerinde altın üzüm salkımı-7.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Zeytin tonlarında taze üzüm salkımı-7.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Zeytin ve somon fonunda bordo üzüm salkımı-18.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\Zeytin yeşili yüzeyde açık yeşil üzüm salkımı-20.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\depositphotos_83585690-stock-photo-bunch-of-colorful-grapes.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\images (6).png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\images (8).png,taze_uzum,curuk_uzum,0.5241,False
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\istockphoto-1085276044-2048x2048.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\istockphoto-1186925687-1024x1024.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\istockphoto-1416020004-2048x2048.png,taze_uzum,taze_uzum,1.0000,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\İndigo Basamakta Pembe Üzüm Salkımı-9.png,taze_uzum,taze_uzum,0.9999,True
+C:\Users\MELSA ÖZKAYA\Desktop\tasarim\data_256\val\taze_uzum\İndigo camda taze mor üzüm salkımı-25.png,taze_uzum,taze_uzum,1.0000,True

@@ -1,0 +1,13 @@
+,curuk_cilek,curuk_elma,curuk_muz,curuk_nar,curuk_portakal,curuk_uzum,taze_cilek,taze_elma,taze_muz,taze_nar,taze_portakal,taze_uzum
+curuk_cilek,72,0,0,0,0,0,3,0,0,0,0,0
+curuk_elma,0,71,0,0,0,1,0,3,0,0,0,0
+curuk_muz,0,0,75,0,0,0,0,0,0,0,0,0
+curuk_nar,0,0,0,74,1,0,0,0,0,0,0,0
+curuk_portakal,0,0,0,0,75,0,0,0,0,0,0,0
+curuk_uzum,0,0,0,0,0,74,0,0,0,0,0,1
+taze_cilek,0,0,0,0,0,0,75,0,0,0,0,0
+taze_elma,0,0,0,0,0,0,0,75,0,0,0,0
+taze_muz,0,0,0,0,0,0,0,0,75,0,0,0
+taze_nar,0,0,0,0,0,0,0,0,0,75,0,0
+taze_portakal,0,0,0,0,1,1,0,0,0,0,73,0
+taze_uzum,0,0,0,0,0,1,0,0,0,0,0,74
